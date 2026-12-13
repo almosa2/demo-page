@@ -1,0 +1,6 @@
+{
+  "name": "TheLine — Visual Knowledge Platform",
+  "description": "Complex ideas. Clear lines. An editorial visual knowledge platform by Gerald Hollaus explaining scientific and practical models through clear diagrams and YouTube videos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

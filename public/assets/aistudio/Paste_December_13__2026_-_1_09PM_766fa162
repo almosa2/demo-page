@@ -1,0 +1,1366 @@
+# THELINE — WHITE EDITORIAL KNOWLEDGE PLATFORM
+## Complete Website Design Prompt / Final Creative Direction
+
+### PROJECT OBJECTIVE
+
+Design a premium, modern, content-rich, fully responsive homepage for **TheLine**, an educational platform founded by Gerald Hollaus.
+
+Website: https://www.theline.at  
+Brand: TheLine  
+Founder: Gerald Hollaus  
+Industry: Education
+
+TheLine presents scientific and practical models, theories, and concepts from different disciplines through visual diagrams, graphical models, and educational YouTube videos.
+
+The platform aims to help students and curious minds understand complex ideas, identify patterns, recognize relationships, and develop independent thinking.
+
+The website will eventually contain more than 50 scientific and practical models.
+
+The YouTube channel is one of the most important parts of the platform. Most models presented on the website will be explained through YouTube videos.
+
+### CORE BRAND MESSAGE
+
+**Complex ideas. Clear lines.**
+
+Supporting brand philosophy:
+
+**See the model. Follow the line. Think for yourself.**
+
+The website must communicate three important identities:
+
+1. TheLine as a recognizable visual knowledge platform.
+2. Gerald Hollaus as the founder and educational face behind the platform.
+3. The Line as a distinctive visual language representing trajectories, processes, developments, and relationships.
+
+The result should look like a sophisticated contemporary educational publication combined with a scientific visual knowledge platform.
+
+---
+
+# 01. ART DIRECTION & VISUAL CONCEPT
+
+Create a design direction called:
+
+**WHITE EDITORIAL / THE LANGUAGE OF LINES**
+
+Use the existing TheLine homepage design as the creative foundation, but refine its visual identity and information architecture according to the latest contest holder feedback.
+
+The design should combine:
+
+- Swiss editorial graphic design.
+- Contemporary scientific publishing.
+- Minimalist information design.
+- Modular content layouts.
+- Elegant editorial typography.
+- Data visualization.
+- Line-based illustrations.
+- Human-centered educational branding.
+
+### IMPORTANT VISUAL REQUIREMENT
+
+The entire website must predominantly use a PURE WHITE BACKGROUND.
+
+Use:
+
+- Main background: #FFFFFF.
+- Card backgrounds: #FFFFFF.
+- Subtle content surfaces: #F7F9F7.
+- Borders: #E7EBE8.
+- Text: #202722.
+
+Do not use warm beige or cream as the dominant website background.
+
+Do not use large pastel-colored background sections.
+
+Do not create large dark green blocks throughout the page.
+
+Dark backgrounds may be used sparingly in the footer or small supporting elements, but the main visual experience must remain bright, clean, white, and editorial.
+
+### Overall visual impression
+
+The website should feel:
+
+- Modern.
+- Intelligent.
+- Structured.
+- Professional.
+- Editorial.
+- Scientific.
+- Approachable.
+- Content-rich.
+- Visually distinctive.
+
+Avoid generic SaaS landing page aesthetics.
+
+Avoid excessive whitespace that makes the website appear empty.
+
+Avoid unnecessary decorative cards.
+
+Avoid excessive rounded corners and heavy shadows.
+
+Prioritize structured layouts, meaningful content, and consistent spacing.
+
+---
+
+# 02. COLOR SYSTEM
+
+Use a controlled color system based on the contest holder's stated preferences.
+
+Primary brand color:
+**Forest Green — #315F49**
+
+Secondary accent:
+**Scientific Blue — #527B9A**
+
+Signal accent:
+**Burnt Orange — #EA7949**
+
+Neutral colors:
+- Pure White: #FFFFFF.
+- Ink Black: #202722.
+- Dark Graphite: #303B36.
+- Border Grey: #E7EBE8.
+- Soft Surface: #F7F9F7.
+- Secondary Text: #747D77.
+
+### Color hierarchy
+
+Use approximately:
+
+- 82–88% white and white-based surfaces.
+- 7–10% neutral text, borders, and dark typography.
+- 4–7% green and blue graphical elements.
+- 1–3% orange highlights.
+
+These are visual guidelines, not rigid limits.
+
+### Color usage
+
+Forest Green:
+- Main brand line.
+- Primary CTA.
+- Important headings.
+- Selected diagram curves.
+- Brand signature.
+
+Scientific Blue:
+- Secondary graph trajectories.
+- Supporting scientific diagrams.
+- Secondary model indicators.
+- Additional category graphics.
+
+Burnt Orange:
+- Logo dots.
+- Important graph markers.
+- Selected highlighted words.
+- Video play indicators.
+- Important data points.
+- Small graphic accents.
+
+Do not use orange as a large background color.
+
+Do not color every category differently.
+
+All categories must share one consistent visual identity.
+
+---
+
+# 03. LOGO DESIGN
+
+Use the simple typographic wordmark:
+
+**theline.**
+
+Follow the contest holder's explicit logo feedback:
+
+- Keep the letterforms dark.
+- Color the dot above the letter i in Burnt Orange.
+- Color the final period after the wordmark in the same Burnt Orange.
+- Do not recolor the entire letter i.
+- Maintain accurate typography and spacing.
+
+Desktop logo:
+- Width: 85–105px.
+- Height: 24–28px.
+
+Mobile logo:
+- Width: 80–90px.
+
+The logo must remain recognizable at small sizes.
+
+---
+
+# 04. DISTINCTIVE BRAND ELEMENT — THE SIGNATURE LINE
+
+This is one of the highest priorities of the design.
+
+Create a unique visual identity called:
+
+**THE SIGNATURE TRAJECTORY**
+
+The line must communicate:
+- Change over time.
+- Development.
+- Growth.
+- Transformation.
+- Relationships.
+- Different trajectories across scientific models.
+
+### Signature Line visual characteristics
+
+Create a recognizable continuous line with:
+
+- One visible starting point.
+- A distinctive change in direction.
+- Smooth curves.
+- One or more selected marker points.
+- A recognizable ending point.
+
+Main line:
+Forest Green.
+
+Secondary line:
+Scientific Blue.
+
+Start and endpoint markers:
+Burnt Orange.
+
+### Technical visual specifications
+
+- Standard stroke width: 1.5–2px.
+- Featured stroke width: 2–3px.
+- Marker diameter: 5–7px.
+- Grid line opacity: 15–25%.
+- Watermark opacity: 4–8%.
+- Decorative line radius: smooth SVG curves.
+- Avoid random scribbles.
+
+### Where the signature element must appear
+
+1. Hero as a subtle oversized watermark.
+2. Main featured scientific diagram.
+3. Navigation or logo-related brand artwork.
+4. Category section headings.
+5. Model cards.
+6. Video thumbnails.
+7. Founder introduction.
+8. Section transitions.
+9. Publication artwork.
+10. Footer.
+
+The signature line should feel like a recurring brand symbol rather than an ordinary graph.
+
+IMPORTANT:
+
+Do not confuse the Signature Trajectory with scientific model diagrams.
+
+The signature trajectory is the brand's visual identity.
+
+Scientific diagrams must independently and accurately represent their respective models.
+
+---
+
+# 05. GLOBAL GRID SYSTEM & LAYOUT PLANNING
+
+Create a highly disciplined layout system.
+
+The homepage should look carefully planned, with consistent alignment, predictable spacing, and balanced content density.
+
+## Desktop reference: 1440px
+
+- Canvas width: 1440px.
+- Maximum content width: 1200px.
+- Left margin: 120px.
+- Right margin: 120px.
+- Grid: 12 columns.
+- Column gutter: 24px.
+- Column width: approximately 78px.
+- Navbar height: 76px.
+
+All major sections must align to the same 1200px content container.
+
+Do not randomly change the horizontal alignment between sections.
+
+### Tablet reference: 768px
+
+- Side padding: 40px.
+- Grid: 8 columns.
+- Gutter: 20px.
+
+### Mobile reference: 390px
+
+- Side padding: 20px.
+- Grid: 4 columns.
+- Gutter: 16px.
+
+### Spacing scale
+
+Use a consistent spacing system:
+
+| Token | Size | Purpose |
+|---|---:|---|
+| XS | 4px | Icon alignment |
+| S | 8px | Compact internal spacing |
+| M | 12px | Labels and captions |
+| L | 16px | Text and component gaps |
+| XL | 20px | Compact card spacing |
+| 2XL | 24px | Standard card padding |
+| 3XL | 32px | Content groups |
+| 4XL | 40px | Large content separation |
+| 5XL | 48px | Subsection spacing |
+| 6XL | 64px | Main content separation |
+| 7XL | 80px | Compact section spacing |
+| 8XL | 96px | Standard section padding |
+| 9XL | 112px | Large section padding |
+
+### Global layout rules
+
+- Every section must use the same centered content container.
+- Maintain consistent heading alignment.
+- Keep cards aligned to the grid.
+- Use thin dividers between related content blocks.
+- Avoid excessive vertical gaps.
+- Use whitespace intentionally.
+- Maintain a clear balance between text, diagrams, and video content.
+
+---
+
+# 06. TYPOGRAPHY SYSTEM
+
+Use a refined typography combination.
+
+Primary typeface:
+Inter, Geist, Helvetica Neue, or similar.
+
+Secondary editorial typeface:
+Instrument Serif or Newsreader.
+
+Use the sans-serif font for navigation, body text, technical labels, and most headings.
+
+Use serif italic selectively for brand expressions and important editorial phrases.
+
+### Desktop typography
+
+- Hero headline: 68–76px.
+- Main section heading: 40–44px.
+- Category heading: 30–36px.
+- Model title: 20–24px.
+- Video title: 20–22px.
+- Body text: 15–17px.
+- Card descriptions: 14–15px.
+- Category labels: 10–12px.
+- Diagram annotations: 9–11px.
+
+### Line heights
+
+- Hero: 1.05–1.1.
+- Main headings: 1.15.
+- Card headings: 1.3.
+- Body: 1.55–1.65.
+- Captions: 1.4.
+
+Use consistent text widths.
+
+Avoid long text lines that span the entire content container.
+
+---
+
+# 07. HOMEPAGE INFORMATION ARCHITECTURE
+
+Follow this exact content hierarchy:
+
+01. Navigation.
+02. Hero — Brand Introduction.
+03. Founder Credibility Strip.
+04. Featured YouTube Model.
+05. Explore Five Knowledge Categories.
+06. Complete Model Library Preview.
+07. Educational Philosophy — Independent Thinking.
+08. Founder Profile — Gerald Hollaus.
+09. Latest YouTube Videos.
+10. Connected Knowledge / Related Models.
+11. Book & Publications.
+12. Newsletter & Social Media.
+13. Footer.
+
+### Strategic hierarchy
+
+The two most important homepage elements are:
+
+1. YouTube video experience.
+2. Five scientific and practical knowledge categories.
+
+The hero must immediately communicate the brand.
+
+The first featured video must encourage users to watch and explore.
+
+The category system must make the model library discoverable.
+
+The founder section must establish personal credibility and brand recognition.
+
+All remaining sections should support these priorities.
+
+---
+
+# SECTION 01 — NAVIGATION
+
+Create a clean, horizontal navigation bar on a pure white background.
+
+### Layout specification
+
+- Height: 76px.
+- Content width: 1200px.
+- Logo aligned left.
+- Navigation aligned right.
+- Menu gap: 24–28px.
+- Logo width: 90px.
+- Navigation font: 13–14px.
+- CTA height: 40px.
+- Bottom border: 1px solid #E7EBE8.
+
+### Menu items
+
+- Concepts.
+- Categories.
+- Videos.
+- About.
+- Publications.
+- Explore Models CTA.
+
+Use Forest Green for the primary CTA.
+
+### Optional functionality
+
+- Sticky navigation on scroll.
+- Search icon.
+- Mobile hamburger navigation.
+
+Keep the navigation compact and unobtrusive.
+
+---
+
+# SECTION 02 — HERO
+
+Create a distinctive white-background editorial hero.
+
+Main heading:
+
+**Complex ideas. Clear lines.**
+
+Supporting copy:
+
+"Explore scientific and practical models across different disciplines through visual explanations and engaging educational videos. Discover the connections, understand the patterns, and think for yourself."
+
+Primary CTA:
+"Explore Models ↗"
+
+Secondary CTA:
+"Watch on YouTube ↗"
+
+### Desktop composition
+
+Use a two-column layout.
+
+Left: 5 columns.
+
+Right: 7 columns.
+
+### Left column contents
+
+- Small eyebrow label.
+- Hero heading.
+- Supporting paragraph.
+- Two CTA buttons.
+- Optional small brand descriptor.
+
+### Right column contents
+
+- Large scientific visualization.
+- Featured Product Life Cycle diagram.
+- Signature Trajectory watermark.
+- Graph labels.
+- Four model phases.
+- Orange markers.
+
+### Dimensions
+
+- Hero height: 590–640px.
+- Top padding: 72–88px.
+- Bottom padding: 72–88px.
+- Left column width: approximately 486px.
+- Right visual width: approximately 690px.
+- Hero headline: 68–76px.
+- Text width: 440px.
+- Graph panel height: 320–340px.
+- Panel internal padding: 24px.
+- Heading-to-paragraph gap: 20px.
+- Paragraph-to-button gap: 24px.
+- Button gap: 12px.
+
+### Visual appearance
+
+The graph must have:
+- White background.
+- Very subtle grid.
+- Forest Green main curve.
+- Blue supporting lines if necessary.
+- Orange signal markers.
+- Small and readable axis labels.
+
+No large dark graph containers.
+
+Use subtle neutral borders.
+
+The Signature Trajectory may appear as a faint oversized watermark behind the graph, but must not reduce legibility.
+
+---
+
+# SECTION 03 — FOUNDER CREDIBILITY STRIP
+
+Introduce Gerald Hollaus immediately after the hero.
+
+### Content
+
+Small real portrait.
+
+Name:
+"Gerald Hollaus"
+
+Role:
+"Founder & Educator"
+
+Experience:
+"20 years of university teaching experience."
+
+CTA:
+"Meet the Founder ↗"
+
+### Dimensions
+
+- Section height: 112–128px.
+- Container width: 1200px.
+- Portrait: 68 × 84px.
+- Horizontal image-to-text gap: 18px.
+- Text gap: 4–6px.
+- Vertical alignment: centered.
+- Top and bottom borders: light grey.
+
+Use the actual uploaded founder photograph supplied by the contest holder.
+
+Do not create or substitute an artificial portrait.
+
+Keep this section compact and editorial.
+
+---
+
+# SECTION 04 — FEATURED YOUTUBE MODEL
+
+This section is especially important.
+
+The contest holder explicitly stated that YouTube will be one of the most important parts of the platform and that most models will be presented through YouTube videos.
+
+Therefore, create a clear featured video experience immediately after the founder introduction.
+
+Section eyebrow:
+"FEATURED VIDEO / THELINE"
+
+Heading:
+"See a concept come to life."
+
+Featured video title:
+"Understanding the Product Life Cycle"
+
+Description:
+"Discover how a product develops through different stages and how its position changes over time."
+
+### Desktop layout
+
+- Main video: 7 columns.
+- Supporting information: 5 columns.
+- Gap: 32px.
+- Container: 1200px.
+
+### Main video panel
+
+- Aspect ratio: 16:9.
+- Approximate dimensions: 680 × 383px.
+- Custom thumbnail.
+- Scientific S-curve artwork.
+- Large central play button.
+- Burnt Orange as play signal.
+- Video duration label.
+- Category label.
+
+### Supporting information
+
+- Category.
+- Video title.
+- Short introduction.
+- Four key model phases.
+- Watch on YouTube CTA.
+
+Add a secondary row of two compact video previews below or beside the main feature when appropriate.
+
+### Interaction
+
+The video thumbnail must lead to the corresponding YouTube video or a lightweight embedded video player.
+
+Do not use autoplay.
+
+Do not invent actual YouTube URLs.
+
+Use editable demonstration content until the official videos are provided.
+
+CTA:
+"Explore the YouTube Channel ↗"
+
+---
+
+# SECTION 05 — FIVE KNOWLEDGE CATEGORIES
+
+This is one of the most important content requirements in the brief.
+
+Create five clearly identifiable homepage category sections:
+
+1. Marketing.
+2. Change Management.
+3. Business Administration.
+4. Innovation.
+5. Finance.
+
+Each category must have several line-based scientific model previews.
+
+Do not present the entire category system only as small filter buttons.
+
+### CONSISTENT CATEGORY LAYOUT
+
+Every category must follow a reusable editorial layout.
+
+Desktop:
+- Left information area: 4 columns.
+- Right model previews: 8 columns.
+- Two model cards per category row.
+- Container width: 1200px.
+- Card gap: 24px.
+
+### Left category information
+
+Include:
+- Category numbering.
+- Category title.
+- Concise description.
+- Small Signature Trajectory.
+- Explore Category CTA.
+
+### Right model cards
+
+Each card contains:
+- Large diagram preview.
+- Model category or label.
+- Model title.
+- One or two lines of explanation.
+- YouTube indicator.
+- Explore or Watch CTA.
+
+### Category row dimensions
+
+- Approximate height: 260–300px.
+- Left information width: 384px.
+- Right content width: 792px.
+- Individual card width: approximately 384px.
+- Card padding: 20px.
+- Diagram area: 155px height.
+- Diagram aspect ratio: approximately 16:10.
+- Internal text gaps: 8–12px.
+- Model title: 20–22px.
+- Description: 13–14px.
+- CTA: 12px.
+
+Vertical spacing:
+- Between content groups: 16–20px.
+- Between category rows: 32–40px.
+- Section top and bottom padding: 72–88px.
+
+Use thin horizontal dividers between categories.
+
+### CATEGORY 01 — MARKETING
+
+Title:
+"Marketing"
+
+Description:
+"Understand markets, products, consumer behavior, and the strategic decisions behind marketing."
+
+Suggested models:
+- Product Life Cycle.
+- AIDA Model.
+- Ansoff Matrix.
+- Market Segmentation.
+
+Display two selected model previews initially.
+
+### CATEGORY 02 — CHANGE MANAGEMENT
+
+Title:
+"Change Management"
+
+Description:
+"Explore the processes and dynamics behind organizational transformation."
+
+Suggested models:
+- Change Curve.
+- Lewin's Change Model.
+- Change Management Process.
+- Organizational Development.
+
+### CATEGORY 03 — BUSINESS ADMINISTRATION
+
+Title:
+"Business Administration"
+
+Description:
+"Discover the frameworks and models that explain business structures, strategies, and development."
+
+Suggested models:
+- SWOT Analysis.
+- Business Model Canvas.
+- Business Growth.
+- Organizational Structures.
+
+### CATEGORY 04 — INNOVATION
+
+Title:
+"Innovation"
+
+Description:
+"Explore how new ideas emerge, develop, spread, and shape different industries."
+
+Suggested models:
+- Innovation S-Curve.
+- Diffusion of Innovations.
+- Innovation Process.
+- Technology Adoption.
+
+### CATEGORY 05 — FINANCE
+
+Title:
+"Finance"
+
+Description:
+"Understand financial processes, investment relationships, and models of financial development."
+
+Suggested models:
+- Compound Interest.
+- Cash Flow Development.
+- Investment Growth.
+- Financial Planning Models.
+
+IMPORTANT:
+
+These are proposed sample concepts for design demonstration.
+
+Do not fabricate scientific data or claim that these models are already part of the client's published content.
+
+Create unique and appropriate line-based visualizations for each sample model.
+
+### Visual requirements
+
+All concept preview diagrams must:
+- Use consistent stroke weights.
+- Use the same green and blue palette.
+- Use orange only for important markers.
+- Have readable labels.
+- Use a clean white or subtly tinted surface.
+- Make the diagram more prominent than decorative text.
+
+Do not assign a separate pastel background to every category.
+
+---
+
+# SECTION 06 — EXPLORE ALL MODELS
+
+Create a structured model library preview.
+
+Section eyebrow:
+"THE MODEL COLLECTION"
+
+Headline:
+"Find your perspective."
+
+Supporting copy:
+
+"Browse the growing collection of scientific and practical models from different fields of knowledge."
+
+### Search and filters
+
+At the top include:
+- Search input.
+- All Models filter.
+- Marketing.
+- Change Management.
+- Business Administration.
+- Innovation.
+- Finance.
+- Sorting dropdown.
+
+### Layout dimensions
+
+- Container width: 1200px.
+- Search bar width: approximately 520px.
+- Search height: 44px.
+- Filter controls: 40–44px height.
+- Toolbar bottom margin: 20–24px.
+- Six featured items.
+- Three columns.
+- Two rows.
+- Grid gap: 20px.
+
+Each model preview should contain:
+- Compact line illustration.
+- Model title.
+- Category.
+- One-line description.
+- Arrow link.
+
+Use white cards, thin borders, and consistent alignment.
+
+CTA:
+"Explore All Models ↗"
+
+Future library:
+`/concepts`
+
+Prepare the system for more than 50 models.
+
+---
+
+# SECTION 07 — INDEPENDENT THINKING
+
+Create an elegant educational philosophy section on a white background.
+
+Do not use a large full-width dark green background.
+
+Headline:
+
+"Understand the model. Think for yourself."
+
+Supporting copy:
+
+"Models help us recognize patterns and ask better questions. They provide a starting point for exploring ideas, evaluating possibilities, and developing our own perspectives."
+
+Create three content blocks:
+
+01 — OBSERVE
+
+"Recognize the structure behind an idea."
+
+02 — QUESTION
+
+"Explore relationships, assumptions, and different possibilities."
+
+03 — THINK
+
+"Develop your own understanding and independent perspective."
+
+### Layout
+
+- Three equal columns.
+- Column gap: 24px.
+- Illustration area: 120–150px.
+- Card padding: 20–24px.
+- Heading: 20–22px.
+- Body: 14–15px.
+- Section padding: 80–96px.
+
+### Visual treatment
+
+Use:
+- Large typographic numbers.
+- Small trajectory graphics.
+- Thin connecting lines.
+- Green primary markers.
+- Orange emphasis points.
+- Generous but controlled spacing.
+
+Add one continuous Signature Trajectory connecting the three stages.
+
+The section should look like a sophisticated educational editorial infographic.
+
+---
+
+# SECTION 08 — FOUNDER PROFILE
+
+Create an editorial portrait section for Gerald Hollaus.
+
+Section label:
+"THE PERSON BEHIND THE LINE"
+
+Headline:
+"Meet Gerald Hollaus."
+
+Role:
+"Founder & Educator"
+
+Experience:
+"20 years of university teaching experience."
+
+Suggested copy:
+
+"TheLine is built on the belief that understanding begins with asking better questions.
+
+Founded by Gerald Hollaus, an educator with 20 years of university teaching experience, the platform brings scientific and practical models closer to students and curious minds.
+
+Its aim is not simply to deliver information, but to inspire people to explore ideas, recognize connections, and develop their own perspectives."
+
+### Desktop layout
+
+Left:
+- Founder biography.
+- Heading.
+- Role.
+- Experience.
+- Educational philosophy.
+- CTA.
+
+Right:
+- Large actual portrait.
+
+### Dimensions
+
+- Container width: 1200px.
+- Left column: 7 columns.
+- Right column: 5 columns.
+- Column gap: 48px.
+- Photo ratio: 4:5.
+- Approximate photo: 460 × 575px.
+- Section padding: 88–104px.
+- Headline: 40–44px.
+- Paragraph width: 580px.
+- Body: 16px.
+- Paragraph spacing: 16px.
+
+### Portrait treatment
+
+Use the authentic founder image from the contest brief.
+
+- Natural lighting.
+- Neutral background.
+- Professional but approachable.
+- Editorial composition.
+- Minimal retouching.
+- No artificial effects.
+
+Add a very subtle Signature Trajectory watermark near the portrait edge.
+
+Do not cover Gerald's face or interfere with portrait readability.
+
+CTA:
+"Discover Gerald's Approach ↗"
+
+---
+
+# SECTION 09 — LATEST YOUTUBE VIDEOS
+
+The YouTube channel is a core part of TheLine.
+
+Create a prominent section that clearly communicates that users can continue their learning through video.
+
+Section eyebrow:
+"THELINE / VIDEO JOURNAL"
+
+Headline:
+"Ideas in motion."
+
+Supporting copy:
+
+"Discover short, informative, and engaging explanations of scientific and practical models."
+
+### Video category navigation
+
+- Latest.
+- Marketing.
+- Change Management.
+- Business Administration.
+- Innovation.
+- Finance.
+
+### Main layout
+
+Desktop:
+- One featured video: 7 columns.
+- Two compact videos: 5 columns.
+- Gap: 24px.
+
+Featured thumbnail:
+- 16:9.
+- Large play button.
+- Diagram-based artwork.
+- Video title.
+- Category.
+- Duration.
+- Short description.
+
+Compact videos:
+- 16:9 thumbnails.
+- Play indicators.
+- Titles.
+- Categories.
+- Video duration.
+
+### Dimensions
+
+- Featured thumbnail: approximately 680 × 383px.
+- Compact thumbnail: approximately 480 × 135px when using horizontal preview cards.
+- Card gap: 16px.
+- Title: 20–22px.
+- Metadata: 11–12px.
+
+Use green and blue for diagram graphics.
+
+Use orange for play-button emphasis.
+
+CTA:
+"Watch More on YouTube ↗"
+
+Do not fabricate real video links or channel URLs.
+
+---
+
+# SECTION 10 — CONNECTED KNOWLEDGE
+
+Headline:
+
+"One idea leads to another."
+
+Supporting copy:
+
+"Explore how concepts from different fields connect and help create a broader understanding."
+
+Create three learning-path previews:
+
+01 — Marketing Foundations.
+
+02 — Business Thinking.
+
+03 — Navigating Change.
+
+Each preview must include:
+- Path name.
+- Short description.
+- Related concept names.
+- Small connected-line diagram.
+- Explore CTA.
+
+### Layout
+
+- Three equal columns.
+- Gap: 24px.
+- Card padding: 20px.
+- Diagram height: 130–160px.
+- Heading: 21px.
+- Body: 14px.
+- Section padding: 80–88px.
+
+Use the Signature Trajectory to connect the related concepts.
+
+These learning paths are proposed content organization, not confirmed courses.
+
+---
+
+# SECTION 11 — BOOK & PUBLICATIONS
+
+Create an elegant book showcase.
+
+Use a white background with a clearly defined publication panel.
+
+Section label:
+"COMING SOON / PUBLICATIONS"
+
+Headline:
+"Ideas worth exploring. Knowledge worth keeping."
+
+Supporting copy:
+
+"Take visual learning beyond the screen with upcoming TheLine publications."
+
+### Layout
+
+Left:
+- Heading.
+- Description.
+- Publication update CTA.
+
+Right:
+- Book cover mockup.
+- Scientific trajectory artwork.
+- Editorial typography.
+
+### Dimensions
+
+- Container: 1200px.
+- Columns: 6 + 6.
+- Section padding: 80–96px.
+- Book visual height: 300–340px.
+- Book ratio: 2:3.
+- Heading: 40–42px.
+
+Use a white or soft neutral book cover.
+
+Include green line graphics and subtle orange markers.
+
+Do not invent a confirmed book title or release date.
+
+CTA:
+"Get Publication Updates ↗"
+
+---
+
+# SECTION 12 — NEWSLETTER & SOCIAL MEDIA
+
+Create a clean white newsletter section.
+
+Headline:
+
+"Curiosity doesn't stop here."
+
+Supporting copy:
+
+"Discover new concepts, educational videos, and upcoming publications."
+
+### Form
+
+- Email address input.
+- Subscribe button.
+- Privacy information.
+- Unsubscribe notice.
+
+### Dimensions
+
+- Container width: 1200px.
+- Content maximum width: 640px.
+- Input height: 48–52px.
+- Button height: 48–52px.
+- Form gap: 12px.
+- Section padding: 80–88px.
+
+Social channels:
+- YouTube.
+- Instagram.
+- LinkedIn.
+
+Use placeholders for unavailable social URLs.
+
+Do not create a fake newsletter subscription integration.
+
+---
+
+# SECTION 13 — FOOTER
+
+Create a professional, compact footer.
+
+Use:
+- White logo on dark background.
+- Burnt Orange dots.
+- Forest Green line accent.
+- Clean navigation columns.
+- Thin separator lines.
+
+Include:
+
+EXPLORE:
+- Concepts.
+- Marketing.
+- Change Management.
+- Business Administration.
+- Innovation.
+- Finance.
+
+WATCH:
+- YouTube Videos.
+- Latest Videos.
+
+ABOUT:
+- TheLine.
+- Gerald Hollaus.
+- Publications.
+
+CONNECT:
+- YouTube.
+- Instagram.
+- LinkedIn.
+- Contact.
+
+LEGAL:
+- Imprint.
+- Privacy Policy.
+
+Bottom statement:
+
+"Follow the line. Keep questioning."
+
+---
+
+# 08. CONTENT DENSITY AND VISUAL ORGANIZATION
+
+This requirement is especially important.
+
+The website must contain enough meaningful content to communicate the full educational offering of TheLine.
+
+However, do not interpret content-rich as overcrowded.
+
+Use:
+- Consistent content widths.
+- Strong heading hierarchy.
+- Short and readable descriptions.
+- Diagram-first model previews.
+- Clearly grouped categories.
+- Structured video cards.
+- Consistent card heights.
+- Thin section separators.
+
+Avoid:
+- Excessively large blank areas.
+- Excessive vertical gaps.
+- Huge empty hero panels.
+- Decorative cards without meaningful content.
+- Repetitive layouts without hierarchy.
+- Unnecessary background color changes.
+- Oversized text that pushes content too far down.
+
+The main page must be easy to scan within a few seconds.
+
+Each section should communicate a specific purpose.
+
+---
+
+# 09. MICRO-INTERACTIONS AND BRAND MOTION
+
+Use subtle, meaningful motion.
+
+Recommended:
+- Signature Line drawing animation.
+- Graph marker highlighting.
+- Smooth category navigation.
+- Subtle card hover states.
+- Animated line underline.
+- Video play-button hover.
+- Smooth scrolling.
+- Selected category transitions.
+
+Keep all animations lightweight.
+
+Use SVG and CSS whenever possible.
+
+Do not use heavy background videos.
+
+Respect reduced-motion preferences.
+
+The line animation must reinforce the brand, not distract from the content.
+
+---
+
+# 10. RESPONSIVE DESIGN SPECIFICATIONS
+
+Create complete responsive layouts.
+
+### DESKTOP / 1440px
+
+- 1200px maximum container.
+- 12-column grid.
+- 24px gutters.
+- Full editorial composition.
+- Two-column hero.
+- Category sections using 4 + 8 columns.
+- Three-column model library.
+- Featured video layout.
+
+### TABLET / 768px
+
+- 40px horizontal padding.
+- 8-column grid.
+- 20px gutter.
+- Reduced typography.
+- Reorganized card dimensions.
+- Two-column card layouts where appropriate.
+
+### MOBILE / 390px
+
+- 20px side padding.
+- 4-column grid.
+- 16px gutter.
+- Single-column content.
+- Compact navigation.
+- Hero headline: 38–42px.
+- Section heading: 30–34px.
+- Body text: 15–16px.
+- Card padding: 16px.
+- Buttons: minimum 44px height.
+- Simplified graph labels.
+- Stacked founder content.
+- Stacked video cards.
+
+Mobile content must be reordered by information priority, not simply scaled down.
+
+Keep all category and video navigation accessible.
+
+---
+
+# 11. TECHNICAL REQUIREMENTS
+
+The website must be:
+- Fully responsive.
+- Fast-loading.
+- Accessible.
+- SEO-friendly.
+- Easy to expand.
+- Easy to maintain.
+- Suitable for more than 50 models.
+
+Use:
+- SVG for diagrams.
+- Optimized images.
+- Lazy loading.
+- Semantic content structure.
+- Accessible typography.
+- Proper heading hierarchy.
+- Reusable components.
+- Content-driven data structures.
+
+Support future German and English localization.
+
+Do not invent scientific references, actual video URLs, founder credentials beyond the brief, or real publication details.
+
+Use actual founder photography from the provided assets.
+
+---
+
+# 12. FINAL ART DIRECTION — NON-NEGOTIABLE REQUIREMENTS
+
+The final design must follow these rules:
+
+1. Pure white must be the dominant homepage background.
+2. Forest Green must provide the primary visual identity.
+3. Scientific Blue must be used as a controlled secondary color.
+4. Burnt Orange must be used as a signal color.
+5. TheLine must have a distinctive Signature Trajectory graphic.
+6. The logo must feature the two orange dots.
+7. YouTube content must be clearly prominent.
+8. Five dedicated category sections must appear on the homepage.
+9. Each category must display scientific and practical model previews with line-based illustrations.
+10. Gerald Hollaus must appear as a recognizable founder and personal brand.
+11. The layout must use consistent grid alignment and measured spacing.
+12. The design must be content-rich without being cluttered.
+13. The entire website must preserve the same visual language.
+
+### FINAL BRAND STATEMENT
+
+**THELINE**
+
+Complex ideas. Clear lines.
+
+**See the model. Follow the line. Think for yourself.**
+
+Create a premium white editorial knowledge platform that transforms scientific and practical models into accessible visual experiences.
+
+TheLine should be recognizable through its white visual foundation, green and blue trajectories, orange signal markers, distinctive line symbol, scientific diagrams, and founder-led educational identity.
+
+The final homepage should feel modern, professional, intellectually inspiring, visually distinctive, and ready to evolve into a large educational platform.
